@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meal Scanner · สแกนมื้ออาหาร</title>
+<meta name="description" content="ถ่ายรูปมื้ออาหาร แล้วรู้แคลอรีและสารอาหารโดยประมาณ ใช้งานบน Claude">
+<style>
+  :root { --bg:#f7f5f0; --card:#ffffff; --text:#1f1d1a; --muted:#6b665e; --accent:#c8553d; --line:#e6e1d8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#171614; --card:#211f1c; --text:#f1ede6; --muted:#a39d93; --accent:#e07a5f; --line:#33302b; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Sarabun","Noto Sans Thai",system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  main { max-width:560px; margin:0 auto; padding:48px 20px 40px; }
+  .logo { font-size:48px; }
+  h1 { font-size:32px; margin:8px 0 4px; }
+  .lead { color:var(--muted); font-size:18px; margin:0 0 28px; }
+  .btn { display:block; text-align:center; background:var(--accent); color:#fff; text-decoration:none; font-size:18px; font-weight:600; padding:16px; border-radius:14px; }
+  .btn:active { opacity:.85; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin-top:24px; }
+  h2 { font-size:20px; margin:0 0 12px; }
+  ul, ol { margin:0; padding-left:22px; }
+  li { margin:6px 0; }
+  .note { color:var(--muted); font-size:15px; }
+  footer { text-align:center; color:var(--muted); font-size:13px; margin-top:32px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">🍱</div>
+  <h1>Meal Scanner</h1>
+  <p class="lead">ถ่ายรูปมื้ออาหาร แล้วรู้แคลอรีกับโปรตีน คาร์บ ไขมัน โดยประมาณ</p>
+
+  <a class="btn" href="https://claude.ai/artifact/F9AGJkfv9L7WqbxMANdjsr" target="_blank" rel="noopener">เปิดแอปบน Claude</a>
+
+  <section class="card">
+    <h2>ทำอะไรได้บ้าง</h2>
+    <ul>
+      <li>สแกนรูปอาหาร แล้วประมาณแคลอรีและสารอาหาร</li>
+      <li>บันทึกมื้ออาหารแต่ละวันไว้ดูย้อนหลัง</li>
+      <li>ดูอันดับกับเพื่อน ๆ ในกลุ่ม</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>ก่อนใช้งาน</h2>
+    <ol>
+      <li>มีบัญชี Claude (สมัครฟรีได้ที่ claude.ai)</li>
+      <li>ขอคำเชิญจากเจ้าของแอป แอปนี้เปิดได้เฉพาะคนที่ได้รับเชิญ</li>
+      <li>เข้าสู่ระบบ Claude ด้วยอีเมลที่ได้รับเชิญ แล้วกดปุ่มด้านบน</li>
+    </ol>
+    <p class="note">การสแกนแต่ละครั้งใช้โควตา Claude ของคนที่สแกนเอง ไม่มีค่าใช้จ่ายเพิ่ม</p>
+  </section>
+
+  <footer>ค่าที่ได้เป็นการประมาณ ไม่ใช่คำแนะนำทางการแพทย์</footer>
+</main>
+</body>
+</html>
